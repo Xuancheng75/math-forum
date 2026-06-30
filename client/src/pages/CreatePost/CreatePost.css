@@ -1,0 +1,12 @@
+.create-post-page h1 {
+  margin-bottom: 24px;
+}
+
+.create-form {
+  max-width: 800px;
+}
+
+.create-form .preview-box {
+  min-height: 60px;
+  padding: 14px 18px;
+}
